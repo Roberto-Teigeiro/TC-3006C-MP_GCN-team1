@@ -1,0 +1,45 @@
+{
+  "label_to_idx": {
+    "Adult_Assisting": 0,
+    "Play_Object_Normal": 1,
+    "Play_Object_Risk": 2,
+    "Social_People": 3,
+    "Transit": 4
+  },
+  "idx_to_label": {
+    "0": "Adult_Assisting",
+    "1": "Play_Object_Normal",
+    "2": "Play_Object_Risk",
+    "3": "Social_People",
+    "4": "Transit"
+  },
+  "num_classes": 5,
+  "num_nodes": 25,
+  "num_frames": 48,
+  "num_persons": 4,
+  "num_channels": 2,
+  "max_objects": 8,
+  "window_size": 48,
+  "window_stride": 24,
+  "train_original_count": 316,
+  "train_augmented_count": 920,
+  "val_count": 79,
+  "excluded_classes": [
+    "no_activity",
+    "sliding"
+  ],
+  "train_class_dist": {
+    "3": 184,
+    "0": 184,
+    "4": 184,
+    "1": 184,
+    "2": 184
+  },
+  "val_class_dist": {
+    "3": 20,
+    "4": 46,
+    "1": 6,
+    "0": 6,
+    "2": 1
+  }
+}
